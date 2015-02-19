@@ -1,5 +1,5 @@
 ## Overview
-Due to Fabric doesn't present an API for application upload, we have to use applications provided by Fabric to do this. But problem is that these applications are not designed to use in such way. As you can see upload application to Fabric platform is **not fully** resolved problem and we continue on it.
+Due to Fabric doesn't present an API for application upload, we have to use applications provided by Fabric to do this. But problem is that these applications are not designed to use in such way. So, note that upload application to Fabric platform is **not fully** resolved problem.
 
 [FabricAppUpload.app](https://github.com/airext/fabric/tree/master/tools/FabricAppUpload.app) simulates standard workflow of Fabric app for Mac. It contains two parts:
 * shell script that collects required information for build and provides it to inner Xcode project;
