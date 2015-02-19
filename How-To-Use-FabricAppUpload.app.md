@@ -12,7 +12,21 @@ Due to Fabric doesn't present an API for application upload, we have to use appl
 
 ## Usage
 * Launch [tools/FabricAppUpload.app](https://github.com/airext/fabric/tree/master/tools/FabricAppUpload.app)
+
+![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-launch-application.png)
+
 * Input Fabric API_KEY
+
+![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-enter-api-key.png)
+
 * Input Fabric BUILD_SECRET
+
+![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-enter-build-secret.png)
+
 * Select .IPA file
+
+![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-select-ipa-file.png)
+
 * Select .dSYM file
+
+![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-select-dsym-file.png)
