@@ -11,7 +11,7 @@ Due to Fabric doesn't present an API for application upload, we have to use appl
 * Installed Fabric application for Mac
 
 ## Usage
-Launch [tools/FabricAppUpload.app](https://github.com/airext/fabric/tree/master/tools/FabricAppUpload.app):
+Go to `tools` directory and launch [FabricAppUpload.app](https://github.com/airext/fabric/tree/master/tools/FabricAppUpload.app) application:
 
 ![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-launch-application.png)
 
