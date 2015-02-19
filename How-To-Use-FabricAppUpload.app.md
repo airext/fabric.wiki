@@ -11,22 +11,32 @@ Due to Fabric doesn't present an API for application upload, we have to use appl
 * Installed Fabric application for Mac
 
 ## Usage
-* Launch [tools/FabricAppUpload.app](https://github.com/airext/fabric/tree/master/tools/FabricAppUpload.app)
+Launch [tools/FabricAppUpload.app](https://github.com/airext/fabric/tree/master/tools/FabricAppUpload.app):
 
 ![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-launch-application.png)
 
-* Input Fabric API_KEY
+Enter Fabric API_KEY:
 
 ![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-enter-api-key.png)
 
-* Input Fabric BUILD_SECRET
+You can find API_KEY in your organization settings page on [fabric.io](https://fabric.io/settings/organizations):
+
+![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-find-api-key.png)
+
+Enter Fabric BUILD_SECRET:
 
 ![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-enter-build-secret.png)
 
-* Select .IPA file
+You can find BUILD_SECRET in your organization settings page on [fabric.io](https://fabric.io/settings/organizations):
+
+![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-find-build-secret.png)
+
+Select .IPA file:
 
 ![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-select-ipa-file.png)
 
-* Select .dSYM file
+Select .dSYM file:
 
 ![](https://raw.githubusercontent.com/wiki/airext/fabric/images/fabricappupload-select-dsym-file.png)
+
+That's all!
